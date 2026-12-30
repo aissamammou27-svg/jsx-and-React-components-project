@@ -1,0 +1,33 @@
+body { background: #f5f4ef; color: #191917; }
+.store { max-width: 1120px; }
+.brand { font-size: 1.45rem; font-weight: 800; letter-spacing: -.06em; }
+.brand i { font-size: 2rem; }
+main { min-height: calc(100svh - 150px); }
+.card { border-radius: 1.8rem; box-shadow: 0 18px 56px #3027080d; }
+.product-photo { width: 100%; height: 100%; object-fit: cover; object-position: 90% center; }
+.series { top: 1.6rem; left: 1.6rem; padding: .5rem 1rem; font-size: .8rem; font-weight: 650; }
+.card-body { padding: clamp(1.5rem, 4vw, 3.75rem); }
+.category { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .15em; color: #65655f; }
+.favorite { width: 44px; height: 44px; font-size: 1.1rem; }
+.favorite:hover, .counter button:hover { background: #f5f4ef; }
+h1 { font-size: clamp(3rem, 5.5vw, 5rem); letter-spacing: -.065em; line-height: 1; }
+.description { color: #62625d; line-height: 1.7; margin: 1.35rem 0 1.75rem; }
+.swatch { background: #222; width: 21px; height: 21px; border: 2px solid white; outline: 1px solid #222; margin: 0 4px 0 1px; }
+.counter output { min-width: 1.75rem; }
+.counter button { border-radius: 50%; font-size: 1.2rem; }
+.shipping { color: #686864; font-size: .875rem; }
+dialog { width: min(92%, 400px); }
+dialog::backdrop { background: #17171770; }
+@media (min-width: 992px) {
+  .product-photo { position: absolute; inset: 0; }
+}
+@media (max-width: 991px) {
+  .product-photo { aspect-ratio: 1.25; height: auto; }
+  .series { top: 1rem; left: 1rem; }
+}
+@media (max-width: 400px) {
+  .card-body { padding: 1rem; }
+  .counter button { padding-inline: .5rem; }
+  .shipping { font-size: .78rem; }
+}
+@media (max-width: 991px) { .store { max-width: 620px; } }
